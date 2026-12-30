@@ -1,0 +1,13 @@
+{
+  "name": "外研六上 · 听说读写闯关课件",
+  "short_name": "外研六上闯关",
+  "description": "外研版（三起·新教材）六年级上册 Unit 1-6 听说读写闯关游戏与课堂课件，支持版本更新",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F2F4F8",
+  "theme_color": "#007AFF",
+  "icons": [
+    { "src": "icons/icon-192x192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icons/icon-512x512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
